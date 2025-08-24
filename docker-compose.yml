@@ -1,0 +1,16 @@
+version: "3.9"
+services:
+  terraform-ui:
+    user: "${UID:-1000}:${GID:-1000}"
+    build: .
+    image: terraform-ui:latest
+    ports:
+      - "8080:8080"
+    environment:
+      # These can be omitted; defaults are baked into the image.
+      AWS_REGION: "us-east-1"
+      TFUI_DEBUG: "false"
+    volumes:
+      - ./terraform:/app/terraform
+      - ~/.aws:/home/appuser/.aws:ro
+    restart: unless-stopped

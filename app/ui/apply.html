@@ -1,0 +1,71 @@
+<!doctype html>
+<html>
+<head>
+  <title>{{ app_name }} · Provision</title>
+  <link rel="stylesheet" href="/static/base.css">
+  <script type="module" src="/static/widgets.js"></script>
+</head>
+<body>
+  <h1>Provision a New EC2 Instance</h1>
+
+  <form method="post" action="/apply" id="applyForm">
+    <div class="grid">
+      <label>Account
+        <select id="account" name="account_id" required>
+          <option value="" selected>Select an account…</option>
+        </select>
+      </label>
+
+      <label>Region
+        <select id="region" name="region" required disabled>
+          <option value="">Select region…</option>
+        </select>
+      </label>
+
+      <label>VPC
+        <select id="vpc" name="vpc_id" required disabled>
+          <option value="">Select VPC…</option>
+        </select>
+      </label>
+
+      <label>Subnet
+        <select id="subnet" name="subnet_id" required disabled>
+          <option value="">Select Subnet…</option>
+        </select>
+      </label>
+
+      <label>OS
+        <select name="os_type">
+          <option value="windows2019">Windows Server 2019 (latest)</option>
+          <option value="windows2022">Windows Server 2022 (latest)</option>
+          <option value="linux">Amazon Linux 2 (latest)</option>
+        </select>
+      </label>
+
+      <label>Instance Type
+        <input name="instance_type" value="t3.micro">
+      </label>
+
+      <label>Key Pair (optional)
+        <select id="key" name="key_name" disabled>
+          <option value="">-- no key pair --</option>
+        </select>
+      </label>
+
+      <label>Instance Name (optional)
+        <input name="instance_name" placeholder="e.g., app-server-01">
+      </label>
+
+      <label>Private IP (static)
+        <input name="private_ip" id="private_ip" placeholder="10.0.1.25" required>
+      </label>
+    </div>
+
+    <div class="actions">
+      <button type="submit">Provision</button>
+      <a class="btn" href="/status">Status</a>
+      <a class="btn" href="/destroy">Destroy</a>
+    </div>
+  </form>
+</body>
+</html>

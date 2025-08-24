@@ -1,0 +1,31 @@
+<!doctype html>
+<html>
+<head>
+  <title>{{ app_name }} · Destroy</title>
+  <link rel="stylesheet" href="/static/base.css">
+</head>
+<body>
+  <h1>Destroy</h1>
+  <form method="post" action="/destroy">
+    <fieldset>
+      <legend>Select instances to REMOVE from desired state</legend>
+      {% if instances %}
+        {% for k, v in instances.items() %}
+          <label class="checkbox">
+            <input type="checkbox" name="instance_keys" value="{{ k }}"> {{ k }}
+          </label><br>
+        {% endfor %}
+      {% else %}
+        <p>No instances recorded.</p>
+      {% endif %}
+    </fieldset>
+    <label>Password
+      <input type="password" name="password" required>
+    </label>
+    <div class="actions">
+      <button type="submit">Apply Destroy</button>
+      <a class="btn" href="/status">Status</a>
+    </div>
+  </form>
+</body>
+</html>

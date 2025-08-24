@@ -1,0 +1,18 @@
+<!doctype html>
+<html>
+<head>
+  <title>{{ app_name }} · Status</title>
+  <link rel="stylesheet" href="/static/base.css">
+  <meta http-equiv="refresh" content="5">
+</head>
+<body>
+  <h1>Status</h1>
+  <h2>Apply</h2>
+  <pre>{{ apply_status|tojson(indent=2) }}</pre>
+  <h2>Destroy</h2>
+  <pre>{{ destroy_status|tojson(indent=2) }}</pre>
+  <h2>Outputs</h2>
+  <pre>{{ outputs|tojson(indent=2) }}</pre>
+  <p><a href="/apply">Back</a> · <a href="/apply_logs" target="_blank">Apply logs</a> · <a href="/destroy_logs" target="_blank">Destroy logs</a></p>
+</body>
+</html>

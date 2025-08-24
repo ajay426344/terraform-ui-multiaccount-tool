@@ -1,0 +1,62 @@
+{
+  "119944160363:us-east-1:172.31.48.22": {
+    "account_id": "119944160363",
+    "region": "us-east-1",
+    "os_type": "windows2022",
+    "instance_type": "t3.micro",
+    "vpc_id": "vpc-069b844e1d1b36f27",
+    "subnet_id": "subnet-01bd1cdb396efd71c",
+    "private_ip": "172.31.48.22",
+    "key_name": "terraform-windows",
+    "instance_name": "dummy-windows-2022-server",
+    "tags": {}
+  },
+  "119944160363:us-east-1:172.31.48.11": {
+    "account_id": "119944160363",
+    "region": "us-east-1",
+    "os_type": "windows2022",
+    "instance_type": "t3.micro",
+    "vpc_id": "vpc-069b844e1d1b36f27",
+    "subnet_id": "subnet-01bd1cdb396efd71c",
+    "private_ip": "172.31.48.11",
+    "key_name": "terraform-windows",
+    "instance_name": "app-windows-test-01",
+    "tags": {}
+  },
+  "119944160363:sa-east-1:172.31.16.99": {
+    "account_id": "119944160363",
+    "region": "sa-east-1",
+    "os_type": "windows2022",
+    "instance_type": "t3.micro",
+    "vpc_id": "vpc-037e929e7d19a7a62",
+    "subnet_id": "subnet-0843a107d3c93ef09",
+    "private_ip": "172.31.16.99",
+    "key_name": "",
+    "instance_name": "app-server-01",
+    "tags": {}
+  },
+  "119944160363:sa-east-1:172.31.32.13": {
+    "account_id": "119944160363",
+    "region": "sa-east-1",
+    "os_type": "windows2019",
+    "instance_type": "t3.micro",
+    "vpc_id": "vpc-037e929e7d19a7a62",
+    "subnet_id": "subnet-0c2edfc2bf87dd62d",
+    "private_ip": "172.31.32.13",
+    "key_name": "",
+    "instance_name": "portal-env",
+    "tags": {}
+  },
+  "119944160363:ap-northeast-2:172.31.0.199": {
+    "account_id": "119944160363",
+    "region": "ap-northeast-2",
+    "os_type": "windows2022",
+    "instance_type": "t3.micro",
+    "vpc_id": "vpc-05fb6f9e19fc0d841",
+    "subnet_id": "subnet-0ae0c3a8c239a5f51",
+    "private_ip": "172.31.0.199",
+    "key_name": "",
+    "instance_name": "app",
+    "tags": {}
+  }
+}
